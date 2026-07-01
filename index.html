@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sistema Solar</title>
+  <style>
+    body { margin: 0; padding: 0; color: #242424; font-family: sans-serif; word-wrap: break-word; overflow-wrap: break-word; }
+    h1, h2, h3, h4, h5, h6 { font-weight: 900; color: #000; }
+    .wrapper { width: 100%; margin: 0 auto; }
+    main { display: block; background-color: #FFF; }
+    section.module.parallax { display: flex; flex-direction: column; justify-content: center; height: 100vh !important; width: 100%; position: relative; overflow: hidden; background-position: 50% 50%; background-repeat: no-repeat; background-attachment: fixed; background-size: cover; }
+    section.module.parallax:after { content: ""; height: 100%; width: 100%; position: absolute; z-index: 8; background: linear-gradient(rgba(0,0,0,0) 0, rgba(0,0,0,0) 60%, #000 100% ); }
+    .container { width: 100%; max-width: 760px; margin: 0 auto; padding: 0 20px; }
+    section.module p { display: block; padding: 10px; border-radius: 10px; margin-bottom: 40px; font-weight: 700; color: #FFF; background: rgba(255, 255, 255, 0.3); }
+    section.module h2 { margin-bottom: 40px; font-size: 30px; color: #FFF; font-weight: 900; text-align: center; }
+    section.module:last-child { margin-bottom: 0; }
+    section.module.content { padding: 40px 0; background: rgba(27, 65, 201, 0.8); }
+    section.module.parallax-1 { background-image: url("imgs/solarsystem.jpg"); }
+    section.module.parallax-2 { background-image: url("imgs/sun.jpg"); }
+    section.module.parallax-3 { background-image: url("imgs/mercury.jpg"); }
+    section.module.parallax-4 { background-image: url("imgs/venus.jpg"); }
+    section.module.parallax-5 { background-image: url("imgs/earth.jpg"); }
+    section.module.parallax-6 { background-image: url("imgs/moon.jpg"); }
+    section.module.parallax-7 { background-image: url("imgs/mars.jpg"); }
+    section.module.parallax-8 { background-image: url("imgs/jupiter.jpg"); }
+    section.module.parallax-9 { background-image: url("imgs/saturn.jpg"); }
+    section.module.parallax-10 { background-image: url("imgs/uranus.jpg"); }
+    section.module.parallax-11 { background-image: url("imgs/neptune.jpg"); }
+    section.module.parallax h1 { color: #FFF; text-align: center; font-size: 78px; z-index: 50; text-transform: uppercase; }
+    header { display: flex; flex-wrap: wrap; position: fixed; z-index: 99; width: 100%; height: 100px; font-family: sans-serif; align-items: center; justify-content: space-between; }
+    header a { color: #FFF; font-weight: 700; position: relative; text-decoration: none; }
+    header a:hover { cursor: pointer; }
+    header a::after { content: ""; position: absolute; bottom: -2px; left: 0; width: 100%; height: 2px; background-color: #FFF; transform: scaleX(0); transform-origin: left; transition: transform 0.3s ease; }
+    header a:hover::after { transform: scaleX(1); }
+    header a:first-child { margin-left: 30px; }
+    header a:last-child { margin-right: 30px; }
+    .button { padding: 10px 20px; background-color: rgba(255, 255, 255, 0.5); color: #fff; text-decoration: none; border-radius: 5px; }
+    .button:hover { background-color: #0056b3; }
+  </style>
+</head>
+<body>
+  <header>
+    <a href="#content_sun">Sol</a>
+    <a href="#content_mercury">Mercúrio</a>
+    <a href="#content_venus">Vênus</a>
+    <a href="#content_earth">Terra</a>
+    <a href="#content_moon">Lua</a>
+    <a href="#content_mars">Marte</a>
+    <a href="#content_jupiter">Júpiter</a>
+    <a href="#content_saturn">Saturno</a>
+    <a href="#content_uranus">Urano</a>
+    <a href="#content_neptune">Netuno</a>
+    <a href="#solarsystem" class="button">Voltar ao topo</a>
+  </header>
+  <div class="wrapper">
+    <main>
+      <section id="solarsystem" class="module parallax parallax-1">
+        <h1>Sistema Solar</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>As Maravilhas do Nosso Sistema Solar</h2>
+        </div>
+      </section>
+      <section id="content_sun" class="module parallax parallax-2">
+        <h1>Sol</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>O Majestoso Sol</h2>
+          <p>O Sol, um corpo celeste radiante e inspirador, ocupa um lugar especial em nosso universo. Com seus raios dourados e brilho ígneo, ele é o centro do nosso sistema solar e a fonte de vida na Terra.</p>
+        </div>
+      </section>
+      <section id="content_mercury" class="module parallax parallax-3">
+        <h1>Mercúrio</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>Uma Beleza Árida</h2>
+          <p>Mercúrio, o planeta mais próximo do Sol, é um mundo escaldante com variações extremas de temperatura. Sua superfície rochosa e árida é marcada por inúmeras crateras, vestígios de antigas colisões cósmicas.</p>
+        </div>
+      </section>
+      <section id="content_venus" class="module parallax parallax-4">
+        <h1>Vênus</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>O Enigma Ardente</h2>
+          <p>Conhecido como o "planeta irmão" da Terra, Vênus é um mundo impressionante envolto em uma espessa atmosfera de nuvens. Sua superfície é uma fornalha ardente, com altas temperaturas capazes de derreter chumbo.</p>
+        </div>
+      </section>
+      <section id="content_earth" class="module parallax parallax-5">
+        <h1>Terra</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>Nosso Majestoso Lar</h2>
+          <p>Nosso amado lar, a Terra, destaca-se como um planeta vibrante e diversificado. Com seus majestosos oceanos, florestas exuberantes e vastas paisagens, ela sustenta uma rica tapeçaria de vida.</p>
+        </div>
+      </section>
+      <section id="content_moon" class="module parallax parallax-6">
+        <h1>Lua</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>A Lua - Companheira Luminosa da Terra</h2>
+          <p>A Lua, nossa vizinha celestial mais próxima, cativa a humanidade há séculos. Como o único satélite natural da Terra, ela ocupa um lugar especial em nossos corações e imaginação.</p>
+        </div>
+      </section>
+      <section id="content_mars" class="module parallax parallax-7">
+        <h1>Marte</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>A Fronteira Vermelha</h2>
+          <p>Marte, frequentemente chamado de "Planeta Vermelho", captura nossa imaginação com seu terreno cor de ferrugem. Possui vulcões imponentes, como o Monte Olimpo, o maior vulcão do sistema solar.</p>
+        </div>
+      </section>
+      <section id="content_jupiter" class="module parallax parallax-8">
+        <h1>Júpiter</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>O Poderoso Guardião</h2>
+          <p>Júpiter, o maior planeta do nosso sistema solar, impõe respeito com seu tamanho imenso e sua icônica atmosfera tempestuosa. Suas faixas de nuvens rodopiantes, incluindo a famosa Grande Mancha Vermelha, criam um espetáculo fascinante.</p>
+        </div>
+      </section>
+      <section id="content_saturn" class="module parallax parallax-9">
+        <h1>Saturno</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>Adornado com Anéis</h2>
+          <p>Saturno, adornado com seus magníficos anéis, cativa a imaginação com sua beleza etérea. Esses anéis icônicos, feitos de inúmeras partículas de gelo, criam uma dança celestial ao redor do planeta.</p>
+        </div>
+      </section>
+      <section id="content_uranus" class="module parallax parallax-10">
+        <h1>Urano</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>A Maravilha Enigmática</h2>
+          <p>Urano, com sua característica única de girar de lado, destaca-se entre os planetas. Sua aparência azul-esverdeada pálida é resultado de sua composição atmosférica.</p>
+        </div>
+      </section>
+      <section id="content_neptune" class="module parallax parallax-11">
+        <h1>Netuno</h1>
+      </section>
+      <section class="module content">
+        <div class="container">
+          <h2>O Misterioso Gigante Azul</h2>
+          <p>Netuno, o oitavo planeta a partir do Sol, é um mundo fascinante e enigmático em nosso sistema solar. Nomeado em homenagem ao deus romano dos mares, é frequentemente chamado de "Gigante Gelado".</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>
